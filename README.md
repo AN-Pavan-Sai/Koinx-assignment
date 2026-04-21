@@ -2,10 +2,6 @@
 
 A responsive React + TypeScript application for simulating crypto tax loss harvesting. Built as part of the KoinX Frontend Intern assignment.
 
-## Live Demo
-
-> Deploy to Vercel and add your link here.
-
 ## Screenshots
 
 ### Main View — Pre & After Harvesting Cards
